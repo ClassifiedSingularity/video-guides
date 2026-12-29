@@ -1,4 +1,4 @@
-# How I made the samurai video
+# How I make my videos
 
 **There was no magic prompt.** Claude Opus 5.6 wrote the code, Blender rendered it, and I kept sending it back until it looked right. There is no AI image or video generator anywhere in it.
 
